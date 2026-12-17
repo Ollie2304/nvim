@@ -1,4 +1,4 @@
-# Neovim 12.0
+# Neovim 13.0
 
 My 13.0 config using mostly [mini.nvim](https://nvim-mini.org) modules
 and the new [pack](https://neovim.io/doc/user/pack/) plugin installer.
